@@ -1,6 +1,6 @@
 # Harvest Treats CMS setup
 
-The content editor is available at `https://harvesttreat.com/admin/` after deployment. It edits the GitHub repository directly, so every publish creates a version-controlled content update.
+Open the content editor at `https://harvesttreat.netlify.app/admin/`. After deployment, `https://harvesttreat.com/admin/` redirects there so the editor and Netlify's OAuth login use the same domain. The editor saves to the GitHub repository directly, so every publish creates a version-controlled content update.
 
 ## One-time GitHub login setup
 
@@ -19,9 +19,13 @@ Decap CMS needs a secure OAuth service to let you sign in to GitHub. Use a free 
 
    `base_url` points to Netlify's authentication service. `site_domain` identifies the Netlify site where you installed the GitHub authentication provider; use only the hostname, without `https://` or a trailing slash.
 
-6. Commit and publish that one configuration change. Then open `/admin/`, choose **Login with GitHub**, and authorize your own GitHub account.
+6. Commit and publish the configuration changes. Then open `https://harvesttreat.netlify.app/admin/`, sign in to Netlify if the site's private-access screen appears, choose **Login with GitHub**, and authorize your own GitHub account.
 
 Only GitHub users with write access to this repository can publish content.
+
+## If login stays on "Authorized"
+
+Close the authorization popup and start a fresh login from `https://harvesttreat.netlify.app/admin/`. Netlify's OAuth response checks the domain of the window that opened the popup; opening the editor on the separate `harvesttreat.com` domain can leave the handoff waiting even after GitHub approves access. The public site's `/admin/` entry redirects to the matching Netlify domain to avoid this mismatch.
 
 ## Editing safely
 

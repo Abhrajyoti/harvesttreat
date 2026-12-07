@@ -7,6 +7,14 @@
     <title>Harvest Treats CMS</title>
   </head>
   <body>
-    <script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
+    <script>
+      if (["harvesttreat.com", "www.harvesttreat.com"].includes(window.location.hostname)) {
+        window.location.replace("https://harvesttreat.netlify.app/admin/" + window.location.hash);
+      } else {
+        const cmsScript = document.createElement("script");
+        cmsScript.src = "https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js";
+        document.body.appendChild(cmsScript);
+      }
+    </script>
   </body>
 </html>
