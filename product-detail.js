@@ -1,4 +1,5 @@
-const products = window.HARVEST_PRODUCTS || [];
+async function initializeProductPage() {
+const products = await (window.HARVEST_PRODUCTS_READY || Promise.resolve(window.HARVEST_PRODUCTS || []));
 const productId = window.HARVEST_PRODUCT_ID || new URLSearchParams(window.location.search).get("product");
 const product = products.find((item) => item.id === productId);
 let selectedVariantId = product?.variants?.find((variant) => variant.quantity === product.quantity)?.id || product?.variants?.[0]?.id;
@@ -31,3 +32,8 @@ cartItems.addEventListener("click", (event) => { const remove = event.target.clo
 page.addEventListener("click", (event) => { const add = event.target.closest("[data-detail-add]"); const change = event.target.closest("[data-detail-change]"); const bag = event.target.closest("[data-go-bag-detail]"); if (add) addToCart(); if (change) { const line = cart.find((item) => item.id === product.id); line.qty = Math.max(0, Math.min(MAX_ITEM_QUANTITY, line.qty + Number(change.dataset.detailChange))); cart = cart.filter((item) => item.qty); saveCart(); renderCart(); renderDetailActions(); } if (bag) openCart(); });
 document.querySelector("#orderButton").addEventListener("click", () => { if (!cart.length) return; const lines = cart.map((line) => { const item = products.find((entry) => entry.id === line.id); return `${line.qty} x ${item.name} (${item.quantity}) - ${formatPrice(item.discountedPrice)} each`; }); window.open(`https://wa.me/919123068708?text=${encodeURIComponent(`Harvest Treats Order List:\n${lines.join("\n")}`)}`, "_blank", "noopener,noreferrer"); });
 renderProduct(); renderVariantPicker(); renderGallery(); renderCart(); renderDetailActions();
+}
+
+initializeProductPage().catch(() => {
+  document.querySelector("#productPage").innerHTML = "<section class=\"not-found\"><h1>Product unavailable</h1><p>Please return to the catalogue and try again.</p><a class=\"primary-button\" href=\"/#products\">Shop all products</a></section>";
+});

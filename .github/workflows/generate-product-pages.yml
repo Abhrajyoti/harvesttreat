@@ -1,0 +1,26 @@
+name: Generate product pages
+
+on:
+  push:
+    branches: [main]
+    paths: [content/products.json, product.html, product-data.js, product-detail.js]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/generate-product-pages.mjs
+      - run: |
+          git config user.name "Harvest Treats CMS"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products
+          git diff --cached --quiet || git commit -m "Generate product pages"
+          git push

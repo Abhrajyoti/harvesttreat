@@ -235,11 +235,11 @@
 
     <section class="offer-spotlight" aria-labelledby="offerTitle">
       <div class="offer-copy">
-        <p class="eyebrow">Introductory offers</p>
-        <p class="offer-kicker">HUGE DISCOUNTS</p>
+        <p class="eyebrow" id="offerEyebrow">Introductory offers</p>
+        <p class="offer-kicker" id="offerKicker">HUGE DISCOUNTS</p>
         <h2 id="offerTitle">Maximum Savings Upto <strong>43%</strong></h2>
-        <p>On selected products. Every order gets a minimum <strong>10% off</strong>.</p>
-        <a class="offer-button" href="#products">View offers <span aria-hidden="true">→</span></a>
+        <p id="offerDescription">On selected products. Every order gets a minimum <strong>10% off</strong>.</p>
+        <a class="offer-button" id="offerButton" href="#products">View offers <span aria-hidden="true">→</span></a>
       </div>
       <div class="offer-visual" aria-hidden="true">
         <span class="offer-rings"></span>
@@ -428,6 +428,7 @@
     <nav aria-label="Footer navigation">
       <a href="#products">Products</a>
       <a href="#categories">Categories</a>
+      <a href="blog/">Journal</a>
     </nav>
     <address class="contact-info">
       <strong>Contact Us</strong>
@@ -453,6 +454,7 @@
     </div>
   </footer>
 
+  <script src="product-data.js"></script>
   <script src="app.js" defer></script>
 </body>
 </html>

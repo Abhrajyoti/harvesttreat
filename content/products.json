@@ -1,0 +1,578 @@
+{
+  "products": [
+    {
+      "id": "premium-makhana",
+      "name": "Premium Makhana / Fox Nut",
+      "image": "Images/Premium_Makhana.jpeg",
+      "quantity": "200g",
+      "price": 350,
+      "discount": 29,
+      "discountedPrice": 250,
+      "category": "Makhana",
+      "description": "Light, crunchy premium makhana, also known as fox nut, for a satisfying everyday snack.",
+      "ingredients": "Makhana (fox nuts).",
+      "nutrition": [
+        "Energy 347 kcal",
+        "Protein 9.7g",
+        "Carbohydrate 77g",
+        "Total fat 0.1g"
+      ],
+      "uses": "Enjoy roasted as a light snack, or add to trail mixes and everyday pantry recipes.",
+      "variants": [
+        {
+          "id": "100g",
+          "quantity": "100g",
+          "sellingPrice": 150,
+          "mrp": 200
+        },
+        {
+          "id": "200g",
+          "quantity": "200g",
+          "sellingPrice": 250,
+          "mrp": 350
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Makhana_Pack.jpeg",
+          "alt": "Harvest Treats Premium Makhana packs"
+        },
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Makhana.jpeg",
+          "alt": "Harvest Treats Makhana pack"
+        },
+        {
+          "type": "video",
+          "src": "Images/Product_Media/Makhana_Video.mp4",
+          "label": "Premium Makhana video"
+        }
+      ],
+      "filters": [
+        "makhana",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "premium makhana / fox nut",
+        "makhana"
+      ],
+      "alt": "Harvest Treats Premium Makhana / Fox Nut pack"
+    },
+    {
+      "id": "americano-almond",
+      "name": "Americano Almond",
+      "image": "Images/Americano_Almonds.jpeg",
+      "quantity": "250g",
+      "price": 400,
+      "discount": 33,
+      "discountedPrice": 270,
+      "category": "Dry Fruits & Nuts",
+      "description": "Crunchy Americano almonds for snack bowls, breakfasts, desserts and daily pantry refills.",
+      "ingredients": "Almonds.",
+      "nutrition": [
+        "Energy 579 kcal",
+        "Protein 21g",
+        "Carbohydrate 22g",
+        "Total fat 50g"
+      ],
+      "uses": "Snack straight from the pack, add to breakfast bowls, bake with them or blend into desserts.",
+      "variants": [
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 270,
+          "mrp": 400
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 525,
+          "mrp": 750
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Almond.jpeg",
+          "alt": "Harvest Treats Americano Almond pack"
+        }
+      ],
+      "filters": [
+        "dry-fruits-nuts",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "americano almond",
+        "dry fruits & nuts"
+      ],
+      "alt": "Harvest Treats Americano Almond pack"
+    },
+    {
+      "id": "cashew-nuts",
+      "name": "Cashew Nuts",
+      "image": "Images/Cashew_Nuts.jpeg",
+      "quantity": "250g",
+      "price": 400,
+      "discount": 33,
+      "discountedPrice": 270,
+      "category": "Dry Fruits & Nuts",
+      "description": "Versatile cashew nuts for snacking, cooking, sweets and gifting.",
+      "ingredients": "Cashew nuts.",
+      "nutrition": [
+        "Energy 553 kcal",
+        "Protein 18g",
+        "Carbohydrate 30g",
+        "Total fat 44g"
+      ],
+      "uses": "A creamy, crunchy addition to snack mixes, gravies, sweets and festive trays.",
+      "variants": [
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 270,
+          "mrp": 400
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 525,
+          "mrp": 750
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Cashew.jpeg",
+          "alt": "Harvest Treats Cashew Nuts pack"
+        }
+      ],
+      "filters": [
+        "dry-fruits-nuts",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "cashew nuts",
+        "dry fruits & nuts"
+      ],
+      "alt": "Harvest Treats Cashew Nuts pack"
+    },
+    {
+      "id": "dry-dates",
+      "name": "Dry Dates",
+      "image": "Images/Dry_Dates.jpeg",
+      "quantity": "200g",
+      "price": 80,
+      "discount": 15,
+      "discountedPrice": 68,
+      "category": "Dry Fruits & Nuts",
+      "description": "Naturally sweet dry dates for traditional recipes, dry-fruit mixes and pantry staples.",
+      "ingredients": "Dried dates.",
+      "nutrition": [
+        "Energy 282 kcal",
+        "Protein 2.5g",
+        "Carbohydrate 75g",
+        "Total fat 0.4g"
+      ],
+      "uses": "Use for natural sweetness in recipes, enjoy as a snack, or pair with nuts and seeds.",
+      "variants": [
+        {
+          "id": "200g",
+          "quantity": "200g",
+          "sellingPrice": 68,
+          "mrp": 80
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 175,
+          "mrp": 250
+        },
+        {
+          "id": "1kg",
+          "quantity": "1kg",
+          "sellingPrice": 340,
+          "mrp": 500
+        }
+      ],
+      "gallery": [],
+      "filters": [
+        "dry-fruits-nuts",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "dry dates",
+        "dry fruits & nuts"
+      ],
+      "alt": "Harvest Treats Dry Dates pack"
+    },
+    {
+      "id": "roasted-mix-seed",
+      "name": "Roasted Mix Seeds",
+      "image": "Images/Mix_Seeds_Roasted.jpeg",
+      "quantity": "200g",
+      "price": 200,
+      "discount": 20,
+      "discountedPrice": 160,
+      "category": "Seeds",
+      "description": "A crunchy roasted seed blend for convenient snacking and topping everyday meals.",
+      "ingredients": "Roasted seed blend (pumpkin, sunflower, watermelon and flax seeds).",
+      "nutrition": [
+        "Energy 559 kcal",
+        "Protein 24g",
+        "Carbohydrate 20g",
+        "Total fat 45g"
+      ],
+      "uses": "Sprinkle over salads and bowls, add to trail mixes, or enjoy by the handful.",
+      "variants": [
+        {
+          "id": "200g",
+          "quantity": "200g",
+          "sellingPrice": 160,
+          "mrp": 200
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 375,
+          "mrp": 500
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Roasted_Mix_Seeds.jpeg",
+          "alt": "Harvest Treats Roasted Mix Seeds pack"
+        }
+      ],
+      "filters": [
+        "seeds",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "roasted mix seeds",
+        "seeds"
+      ],
+      "alt": "Harvest Treats Roasted Mix Seeds pack"
+    },
+    {
+      "id": "pumpkin-seed",
+      "name": "Pumpkin Seeds",
+      "image": "Images/Pumpkin_Seeds.jpeg",
+      "quantity": "200g",
+      "price": 200,
+      "discount": 20,
+      "discountedPrice": 160,
+      "category": "Seeds",
+      "description": "Pumpkin seeds for bowls, baking, trail mixes and everyday snacking.",
+      "ingredients": "Pumpkin seeds.",
+      "nutrition": [
+        "Energy 559 kcal",
+        "Protein 30g",
+        "Carbohydrate 11g",
+        "Total fat 49g"
+      ],
+      "uses": "Top smoothies and salads, fold into baking, or keep nearby for a crunchy snack.",
+      "variants": [
+        {
+          "id": "200g",
+          "quantity": "200g",
+          "sellingPrice": 160,
+          "mrp": 200
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 375,
+          "mrp": 500
+        }
+      ],
+      "gallery": [],
+      "filters": [
+        "seeds",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "pumpkin seeds",
+        "seeds"
+      ],
+      "alt": "Harvest Treats Pumpkin Seeds pack"
+    },
+    {
+      "id": "sunflower-seed",
+      "name": "Sunflower Seeds",
+      "image": "Images/Sunflower_Seeds.jpeg",
+      "quantity": "200g",
+      "price": 150,
+      "discount": 27,
+      "discountedPrice": 110,
+      "category": "Seeds",
+      "description": "Sunflower seeds with a mild nutty crunch for snacks, toppings and pantry recipes.",
+      "ingredients": "Sunflower seeds.",
+      "nutrition": [
+        "Energy 584 kcal",
+        "Protein 21g",
+        "Carbohydrate 20g",
+        "Total fat 51g"
+      ],
+      "uses": "Use in salads, smoothies, granola, baking or a simple snack mix.",
+      "variants": [
+        {
+          "id": "200g",
+          "quantity": "200g",
+          "sellingPrice": 110,
+          "mrp": 150
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 270,
+          "mrp": 450
+        }
+      ],
+      "gallery": [],
+      "filters": [
+        "seeds",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "sunflower seeds",
+        "seeds"
+      ],
+      "alt": "Harvest Treats Sunflower Seeds pack"
+    },
+    {
+      "id": "trail-mix",
+      "name": "Trail Mix",
+      "image": "Images/Trail_Mix.jpeg",
+      "quantity": "250g",
+      "price": 500,
+      "discount": 35,
+      "discountedPrice": 325,
+      "category": "Trail Mix",
+      "description": "A wholesome mix of dry fruits, nuts and seeds for travel, work breaks and active days.",
+      "ingredients": "Dry fruits, nuts and seeds. See the pack for the complete ingredient list.",
+      "nutrition": [
+        "Energy 510 kcal",
+        "Protein 15g",
+        "Carbohydrate 42g",
+        "Total fat 32g"
+      ],
+      "uses": "A convenient companion for travel, office snack breaks, breakfast bowls and sharing.",
+      "variants": [
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 325,
+          "mrp": 500
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 595,
+          "mrp": 800
+        }
+      ],
+      "gallery": [],
+      "filters": [
+        "trail-mix",
+        "dry-fruits-nuts",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "trail mix",
+        "trail mix"
+      ],
+      "alt": "Harvest Treats Trail Mix pack"
+    },
+    {
+      "id": "chia-seeds",
+      "name": "Chia Seeds",
+      "image": "Images/Chia_Ultimate.jpeg",
+      "quantity": "250g",
+      "price": 200,
+      "discount": 20,
+      "discountedPrice": 160,
+      "category": "Seeds",
+      "description": "Premium chia seeds for breakfast bowls, smoothies, puddings and everyday nutritious snacking.",
+      "ingredients": "Chia seeds.",
+      "nutrition": [
+        "Energy 486 kcal",
+        "Protein 17g",
+        "Carbohydrate 42g",
+        "Total fat 31g"
+      ],
+      "uses": "Soak for chia pudding, stir into smoothies, or sprinkle over bowls, salads and yoghurt.",
+      "variants": [
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 160,
+          "mrp": 200
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Chia_Seeds.jpeg",
+          "alt": "Harvest Treats Chia Seeds pack"
+        }
+      ],
+      "filters": [
+        "seeds",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "chia seeds",
+        "seeds"
+      ],
+      "alt": "Harvest Treats Chia Seeds pack"
+    },
+    {
+      "id": "flax-seeds",
+      "name": "Flax Seeds",
+      "image": "Images/Flax_Ultimate.jpeg",
+      "quantity": "250g",
+      "price": 100,
+      "discount": 25,
+      "discountedPrice": 75,
+      "category": "Seeds",
+      "description": "Premium flax seeds for smoothies, breakfast bowls, baking and everyday nutritious snacking.",
+      "ingredients": "Flax seeds.",
+      "nutrition": [
+        "Energy 534 kcal",
+        "Protein 18g",
+        "Carbohydrate 29g",
+        "Total fat 42g"
+      ],
+      "uses": "Grind or soak before adding to smoothies, porridge, yoghurt, bowls and baking.",
+      "variants": [
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 75,
+          "mrp": 100
+        }
+      ],
+      "gallery": [],
+      "filters": [
+        "seeds",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "flax seeds",
+        "seeds"
+      ],
+      "alt": "Harvest Treats Flax Seeds pack"
+    },
+    {
+      "id": "raisins",
+      "name": "Raisins",
+      "image": "Images/Raisin_Ultimate.jpeg",
+      "quantity": "250g",
+      "price": 300,
+      "discount": 43,
+      "discountedPrice": 170,
+      "category": "Dry Fruits & Nuts",
+      "description": "Naturally sweet premium raisins for snack bowls, baking, breakfast and everyday pantry use.",
+      "ingredients": "Raisins (dried grapes).",
+      "nutrition": [
+        "Energy 299 kcal",
+        "Protein 3g",
+        "Carbohydrate 79g",
+        "Total fat 0.5g"
+      ],
+      "uses": "Enjoy as a snack, stir into breakfast bowls, bake into treats or add to savoury dishes.",
+      "variants": [
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 170,
+          "mrp": 300
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 325,
+          "mrp": 550
+        }
+      ],
+      "gallery": [
+        {
+          "type": "image",
+          "src": "Images/Product_Media/Raisin.jpeg",
+          "alt": "Harvest Treats Raisins pack"
+        }
+      ],
+      "filters": [
+        "dry-fruits-nuts",
+        "healthy-snacks",
+        "grocery"
+      ],
+      "keywords": [
+        "raisins",
+        "dry fruits & nuts"
+      ],
+      "alt": "Harvest Treats Raisins pack"
+    },
+    {
+      "id": "pure-cow-ghee",
+      "name": "Pure Cow Ghee",
+      "image": "Images/Pure_Cow_Ghee.jpeg",
+      "quantity": "250g",
+      "price": 300,
+      "discount": 10,
+      "discountedPrice": 270,
+      "category": "Ghee",
+      "description": "Pure cow ghee for cooking, traditional recipes and everyday pantry essentials.",
+      "ingredients": "Pure cow milk fat (ghee).",
+      "nutrition": [
+        "Energy 897 kcal",
+        "Protein 0g",
+        "Carbohydrate 0g",
+        "Total fat 99.8g"
+      ],
+      "uses": "Use for cooking, tempering, sweets and traditional home-style meals.",
+      "variants": [
+        {
+          "id": "100g",
+          "quantity": "100g",
+          "sellingPrice": 140,
+          "mrp": 200
+        },
+        {
+          "id": "250g",
+          "quantity": "250g",
+          "sellingPrice": 270,
+          "mrp": 300
+        },
+        {
+          "id": "500g",
+          "quantity": "500g",
+          "sellingPrice": 520,
+          "mrp": 600
+        }
+      ],
+      "gallery": [],
+      "filters": [
+        "ghee",
+        "grocery"
+      ],
+      "keywords": [
+        "pure cow ghee",
+        "ghee"
+      ],
+      "alt": "Harvest Treats Pure Cow Ghee pack"
+    }
+  ]
+}

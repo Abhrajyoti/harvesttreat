@@ -500,3 +500,47 @@ if (initialSearch) {
 state.cart = restoreCart();
 renderProducts();
 renderCart();
+
+function prepareCmsProducts(catalogue) {
+  return catalogue.map((product) => ({
+    ...product,
+    filters: product.filters || ["grocery"],
+    keywords: product.keywords || [],
+    alt: product.alt || `${product.name} pack`
+  }));
+}
+
+window.HARVEST_PRODUCTS_READY?.then((catalogue) => {
+  if (!catalogue.length) return;
+  products.splice(0, products.length, ...prepareCmsProducts(catalogue));
+  state.cart = restoreCart();
+  renderProducts();
+  renderCart();
+}).catch(() => {
+  // The built-in catalogue remains available if the CMS content cannot load.
+});
+
+fetch(new URL("content/site-settings.json", document.baseURI))
+  .then((response) => response.ok ? response.json() : null)
+  .then((settings) => {
+    const offer = settings?.offer;
+    if (!offer) return;
+    document.querySelector("#offerEyebrow").textContent = offer.eyebrow || "";
+    document.querySelector("#offerKicker").textContent = offer.kicker || "";
+    document.querySelector("#offerDescription").textContent = offer.description || "";
+    const title = document.querySelector("#offerTitle");
+    title.textContent = offer.heading || "";
+    if (offer.highlight) {
+      const highlight = document.createElement("strong");
+      highlight.textContent = ` ${offer.highlight}`;
+      title.append(highlight);
+    }
+    const button = document.querySelector("#offerButton");
+    button.firstChild.textContent = `${offer.buttonLabel || "View offers"} `;
+    if (offer.creative) {
+      document.querySelector(".offer-visual").style.backgroundImage = `linear-gradient(rgba(24,63,53,.15), rgba(24,63,53,.15)), url("${offer.creative}")`;
+      document.querySelector(".offer-visual").style.backgroundSize = "cover";
+      document.querySelector(".offer-visual").style.backgroundPosition = "center";
+    }
+  })
+  .catch(() => {});
