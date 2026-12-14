@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "discount": 29,
+      "discount": 25,
       "ingredients": "Makhana (fox nuts).",
       "price": 350,
       "alt": "Harvest Treats Premium Makhana / Fox Nut pack",
@@ -61,11 +61,11 @@
       "category": "Makhana"
     },
     {
-      "discount": 33,
+      "discount": 25,
       "ingredients": "Almonds.",
       "price": 400,
       "alt": "Harvest Treats Americano Almond pack",
-      "discountedPrice": 270,
+      "discountedPrice": 300,
       "keywords": [
         "americano almond",
         "dry fruits & nuts"
@@ -111,11 +111,11 @@
       "category": "Dry Fruits & Nuts"
     },
     {
-      "discount": 33,
+      "discount": 25,
       "ingredients": "Cashew nuts.",
       "price": 400,
       "alt": "Harvest Treats Cashew Nuts pack",
-      "discountedPrice": 270,
+      "discountedPrice": 300,
       "keywords": [
         "cashew nuts",
         "dry fruits & nuts"
@@ -161,11 +161,11 @@
       "category": "Dry Fruits & Nuts"
     },
     {
-      "discount": 15,
+      "discount": 12,
       "ingredients": "Dried dates.",
       "price": 80,
       "alt": "Harvest Treats Dry Dates pack",
-      "discountedPrice": 68,
+      "discountedPrice": 70,
       "keywords": [
         "dry dates",
         "dry fruits & nuts"
@@ -211,11 +211,11 @@
       "category": "Dry Fruits & Nuts"
     },
     {
-      "discount": 20,
+      "discount": 15,
       "ingredients": "Roasted seed blend (pumpkin, sunflower, watermelon and flax seeds).",
       "price": 200,
       "alt": "Harvest Treats Roasted Mix Seeds pack",
-      "discountedPrice": 160,
+      "discountedPrice": 170,
       "keywords": [
         "roasted mix seeds",
         "seeds"
@@ -261,11 +261,11 @@
       "category": "Seeds"
     },
     {
-      "discount": 20,
+      "discount": 10,
       "ingredients": "Pumpkin seeds.",
       "price": 200,
       "alt": "Harvest Treats Pumpkin Seeds pack",
-      "discountedPrice": 160,
+      "discountedPrice": 180,
       "keywords": [
         "pumpkin seeds",
         "seeds"
@@ -349,11 +349,11 @@
       "category": "Seeds"
     },
     {
-      "discount": 35,
+      "discount": 30,
       "ingredients": "Dry fruits, nuts and seeds. See the pack for the complete ingredient list.",
       "price": 500,
       "alt": "Harvest Treats Trail Mix pack",
-      "discountedPrice": 325,
+      "discountedPrice": 350,
       "keywords": [
         "trail mix",
         "trail mix"
